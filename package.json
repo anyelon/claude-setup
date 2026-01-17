@@ -1,0 +1,26 @@
+{
+  "name": "@your-org/claude-skills",
+  "version": "1.0.0",
+  "description": "Custom Claude instructions, commands, prompts, and agents",
+  "bin": {
+    "@your-org/claude-skills": "bin/install.mjs",
+    "claude-skills": "bin/install.mjs"
+  },
+  "type": "module",
+  "files": [
+    "bin/",
+    "skills/",
+    "commands/",
+    "prompts/",
+    "agents/"
+  ],
+  "keywords": ["claude", "ai", "mcp", "claude-code", "anthropic"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/claude-skills.git"
+  },
+  "publishConfig": {
+    "@your-org:registry": "https://npm.pkg.github.com"
+  },
+  "license": "MIT"
+}
